@@ -9,7 +9,7 @@ import Service from "./components/Service";
 
 function App() {
   return (
-    <div>
+    <div className="bg-dark-custom">
       <Navbar />
       <Hero />
       <About />

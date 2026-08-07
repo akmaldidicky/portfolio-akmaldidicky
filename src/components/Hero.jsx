@@ -3,7 +3,7 @@ import HeroImage from "../assets/hero-image.png";
 
 const Hero = () => {
   return (
-    <div className="bg-dark-custom text-white text-center py-16">
+    <div className=" text-white text-center py-16">
       <img
         src={HeroImage}
         alt=""
